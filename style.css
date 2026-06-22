@@ -1,0 +1,155 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    padding:15px;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+}
+
+.nav-link:hover{
+    color:yellow !important;
+}
+
+/* Hero Section */
+
+.hero{
+    background:#28a745;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.hero .btn{
+    margin-top:20px;
+}
+
+/* Section Headings */
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#28a745;
+}
+
+/* About Image */
+
+#about img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* Cards */
+
+.card{
+    border:none;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card-body{
+    text-align:center;
+}
+
+/* Statistics */
+
+.stats{
+    background:#198754;
+    color:white;
+}
+
+.stats h1{
+    font-size:45px;
+    font-weight:bold;
+}
+
+.stats p{
+    font-size:18px;
+}
+
+/* BMI Section */
+
+#bmi input{
+    margin-bottom:15px;
+}
+
+#result{
+    color:#198754;
+    font-weight:bold;
+}
+
+/* Contact Form */
+
+form input,
+form textarea{
+    border-radius:5px;
+}
+
+button{
+    border-radius:5px !important;
+}
+
+/* Footer */
+
+footer{
+    margin-top:40px;
+}
+
+footer h5{
+    margin-bottom:10px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:35px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.stats h1{
+    font-size:30px;
+}
+
+.nav-link{
+    margin-left:0;
+}
+
+}
